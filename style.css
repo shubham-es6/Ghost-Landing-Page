@@ -1,0 +1,46 @@
+@font-face {
+    font-family: f1;
+    src: url(./Another\ Danger\ -\ Demo.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+
+#main {
+    height: 100%;
+    width: 100%;
+background-image: url(https://images.unsplash.com/photo-1672011012713-de07fc9ee8fc?q=80&w=2232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+background-size: cover;
+background-position: center;
+text-align: center;
+padding: 90px;
+
+
+}
+
+h1 {
+    font-size: 120px;
+    color: white;
+    font-family: f1;
+    font-weight: 150;
+}
+
+
+button {
+    font-size: 20px;
+    padding: 10px 20px;
+    color: white;
+    background-color: #FE6619;
+    border: 2px solid white;
+    font-weight: 600;
+    border-radius: 5px;
+}
